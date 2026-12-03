@@ -1,0 +1,11 @@
+# Default settings. Weakest after the defaults in config.py.
+seed: 42
+model_type: logreg
+logreg_c: 1.0
+forest_trees: 100
+forest_max_depth: 8
+threshold: 0.5
+selection_metric: average_precision
+runs_dir: runs
+registry_dir: registry
+reports_dir: reports

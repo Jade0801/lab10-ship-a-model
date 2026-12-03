@@ -1,0 +1,4 @@
+# Same project, random forest instead of logistic regression.
+model_type: forest
+forest_trees: 200
+forest_max_depth: 8
