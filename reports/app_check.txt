@@ -1,0 +1,4 @@
+StationWatch Gradio App Verification (Local)
+- MODEL_VERSION=v0002: StationWatch serving v0002 from 'registry' at http://127.0.0.1:7860 (verified UI in browser and prediction run)
+- MODEL_VERSION=v9999: StationWatch cannot start: Version 'v9999' not found in 'registry'. Available versions: v0001, v0002.
+- CLI check: python -m stationwatch.cli app-check executed against local environment

@@ -1,0 +1,119 @@
+{
+  "role": "alternative",
+  "name": "forest_t300_d8",
+  "settings": {
+    "seed": 42,
+    "model_type": "forest",
+    "logreg_c": 1.0,
+    "forest_trees": 300,
+    "forest_max_depth": 8,
+    "threshold": 0.5,
+    "selection_metric": "average_precision",
+    "runs_dir": "runs",
+    "registry_dir": "registry",
+    "reports_dir": "reports"
+  },
+  "selection": null,
+  "data": {
+    "fingerprint": "0bcec900b8a43064",
+    "n_train": 3600,
+    "n_val": 1200,
+    "n_test": 1200,
+    "positive_rate_train": 0.2514,
+    "features": [
+      "hour",
+      "weekday",
+      "temp_c",
+      "rain_mm",
+      "capacity",
+      "bikes_now",
+      "event_nearby",
+      "minutes_since_restock"
+    ],
+    "ranges_train": {
+      "hour": [
+        5.0,
+        22.0
+      ],
+      "weekday": [
+        0.0,
+        6.0
+      ],
+      "temp_c": [
+        -16.7,
+        45.3
+      ],
+      "rain_mm": [
+        0.0,
+        5.0
+      ],
+      "capacity": [
+        15.0,
+        35.0
+      ],
+      "bikes_now": [
+        0.0,
+        35.0
+      ],
+      "event_nearby": [
+        0.0,
+        1.0
+      ],
+      "minutes_since_restock": [
+        0.0,
+        719.0
+      ]
+    },
+    "capacities_train": [
+      15,
+      19,
+      23,
+      27,
+      35
+    ]
+  },
+  "metrics": {
+    "validation": {
+      "model": {
+        "average_precision": 0.732922,
+        "roc_auc": 0.886108,
+        "f1": 0.655856,
+        "precision": 0.719368,
+        "recall": 0.602649,
+        "accuracy": 0.840833,
+        "tp": 182,
+        "fp": 71,
+        "fn": 120,
+        "tn": 827
+      },
+      "baseline": {
+        "average_precision": 0.251667,
+        "roc_auc": 0.5,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "accuracy": 0.748333,
+        "tp": 0,
+        "fp": 0,
+        "fn": 302,
+        "tn": 898
+      }
+    },
+    "validation_seeds": null,
+    "test": null
+  },
+  "code_version": "a5349b7",
+  "version": "v0001",
+  "created": "2026-12-03T00:41:05+00:00",
+  "model_file": "model.joblib",
+  "model_sha256": "ae8b0c3be1c0c417370fe9800b923439de11cf412891ec8a2622f5d17dfcec92",
+  "library_versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0"
+  }
+}

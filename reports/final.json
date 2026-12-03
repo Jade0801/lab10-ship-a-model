@@ -1,0 +1,232 @@
+{
+  "selection": {
+    "metric": "average_precision",
+    "best_by_score": "logreg_C0.01",
+    "best_score": 0.763185,
+    "tolerance_seed_range": 0.006328,
+    "tied": [
+      "logreg_C0.01",
+      "logreg_C0.1",
+      "logreg_C1",
+      "logreg_C10"
+    ],
+    "tie_break": "simplest model type first (logreg before forest), then highest validation score",
+    "chosen": "logreg_C0.01"
+  },
+  "chosen": {
+    "name": "logreg_C0.01",
+    "settings": {
+      "seed": 42,
+      "model_type": "logreg",
+      "logreg_c": 0.01,
+      "forest_trees": 100,
+      "forest_max_depth": 8,
+      "threshold": 0.5,
+      "selection_metric": "average_precision",
+      "runs_dir": "runs",
+      "registry_dir": "registry",
+      "reports_dir": "reports"
+    }
+  },
+  "alternative": {
+    "name": "forest_t300_d8",
+    "settings": {
+      "seed": 42,
+      "model_type": "forest",
+      "logreg_c": 1.0,
+      "forest_trees": 300,
+      "forest_max_depth": 8,
+      "threshold": 0.5,
+      "selection_metric": "average_precision",
+      "runs_dir": "runs",
+      "registry_dir": "registry",
+      "reports_dir": "reports"
+    },
+    "validation": {
+      "average_precision": 0.732922,
+      "roc_auc": 0.886108,
+      "f1": 0.655856,
+      "precision": 0.719368,
+      "recall": 0.602649,
+      "accuracy": 0.840833,
+      "tp": 182,
+      "fp": 71,
+      "fn": 120,
+      "tn": 827
+    }
+  },
+  "validation": {
+    "model": {
+      "average_precision": 0.763185,
+      "roc_auc": 0.894025,
+      "f1": 0.604462,
+      "precision": 0.780105,
+      "recall": 0.493377,
+      "accuracy": 0.8375,
+      "tp": 149,
+      "fp": 42,
+      "fn": 153,
+      "tn": 856
+    },
+    "baseline": {
+      "average_precision": 0.251667,
+      "roc_auc": 0.5,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.748333,
+      "tp": 0,
+      "fp": 0,
+      "fn": 302,
+      "tn": 898
+    }
+  },
+  "validation_seeds": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "per_seed": [
+      {
+        "seed": 42,
+        "data_fingerprint": "0bcec900b8a43064",
+        "average_precision": 0.763185,
+        "roc_auc": 0.894025,
+        "f1": 0.604462,
+        "precision": 0.780105,
+        "recall": 0.493377,
+        "accuracy": 0.8375
+      },
+      {
+        "seed": 43,
+        "data_fingerprint": "69bf707326751c5d",
+        "average_precision": 0.75894,
+        "roc_auc": 0.90248,
+        "f1": 0.616302,
+        "precision": 0.771144,
+        "recall": 0.513245,
+        "accuracy": 0.839167
+      },
+      {
+        "seed": 44,
+        "data_fingerprint": "a9772243cefa9a7d",
+        "average_precision": 0.756857,
+        "roc_auc": 0.901481,
+        "f1": 0.581301,
+        "precision": 0.752632,
+        "recall": 0.47351,
+        "accuracy": 0.828333
+      }
+    ],
+    "mean": {
+      "average_precision": 0.759661,
+      "roc_auc": 0.899329,
+      "f1": 0.600688,
+      "precision": 0.76796,
+      "recall": 0.493377,
+      "accuracy": 0.835
+    },
+    "min": {
+      "average_precision": 0.756857,
+      "roc_auc": 0.894025,
+      "f1": 0.581301,
+      "precision": 0.752632,
+      "recall": 0.47351,
+      "accuracy": 0.828333
+    },
+    "max": {
+      "average_precision": 0.763185,
+      "roc_auc": 0.90248,
+      "f1": 0.616302,
+      "precision": 0.780105,
+      "recall": 0.513245,
+      "accuracy": 0.839167
+    }
+  },
+  "test": {
+    "scored_once": true,
+    "model": {
+      "average_precision": 0.798756,
+      "roc_auc": 0.913756,
+      "f1": 0.634656,
+      "precision": 0.858757,
+      "recall": 0.503311,
+      "accuracy": 0.854167,
+      "tp": 152,
+      "fp": 25,
+      "fn": 150,
+      "tn": 873
+    },
+    "baseline": {
+      "average_precision": 0.251667,
+      "roc_auc": 0.5,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.748333,
+      "tp": 0,
+      "fp": 0,
+      "fn": 302,
+      "tn": 898
+    }
+  },
+  "data": {
+    "fingerprint": "0bcec900b8a43064",
+    "n_train": 3600,
+    "n_val": 1200,
+    "n_test": 1200,
+    "positive_rate_train": 0.2514,
+    "features": [
+      "hour",
+      "weekday",
+      "temp_c",
+      "rain_mm",
+      "capacity",
+      "bikes_now",
+      "event_nearby",
+      "minutes_since_restock"
+    ],
+    "ranges_train": {
+      "hour": [
+        5.0,
+        22.0
+      ],
+      "weekday": [
+        0.0,
+        6.0
+      ],
+      "temp_c": [
+        -16.7,
+        45.3
+      ],
+      "rain_mm": [
+        0.0,
+        5.0
+      ],
+      "capacity": [
+        15.0,
+        35.0
+      ],
+      "bikes_now": [
+        0.0,
+        35.0
+      ],
+      "event_nearby": [
+        0.0,
+        1.0
+      ],
+      "minutes_since_restock": [
+        0.0,
+        719.0
+      ]
+    },
+    "capacities_train": [
+      15,
+      19,
+      23,
+      27,
+      35
+    ]
+  }
+}
